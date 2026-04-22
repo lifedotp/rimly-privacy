@@ -42,13 +42,13 @@
 <body>
 
 <h1>Rimly Privacy Policy</h1>
-<p class="updated">Last updated: March 2026</p>
+<p class="updated">Last updated: April 2026</p>
 
 <h2>1. Overview</h2>
-<p>Rimly is a countdown timer app for Android. This policy describes what data Rimly handles and how it is protected.</p>
+<p>Rimly is an Android app that combines a countdown timer, a handwriting notebook, and an audio note recorder. This policy describes what data Rimly handles and how it is protected.</p>
 
 <h2>2. Data stored on your device</h2>
-<p>All app data is stored locally on your device, including:</p>
+<p>All app content is stored locally on your device, including:</p>
 <ul>
     <li>Timer history and favorites</li>
     <li>Active timers and scheduled timers</li>
@@ -56,28 +56,49 @@
     <li>Notebook and blackboard drawings</li>
     <li>App settings and preferences</li>
 </ul>
-<p>Rimly does not transmit any of this data to external servers. There is no cloud storage, no analytics, and no third-party tracking.</p>
+<p>This content is never uploaded to our servers. There is no cloud storage. Audio recordings, handwritten notes and timer data stay on your device (and, optionally, on devices you explicitly pair with via WiFi Sync — see section 3).</p>
 
 <h2>3. WiFi Sync (device-to-device)</h2>
-<p>Rimly includes an optional WiFi Sync feature that allows two devices on the same local network to share timer data and audio notes. When enabled:</p>
+<p>Rimly includes an optional WiFi Sync feature that allows two devices on the same local network to share timer data, audio notes and notebook content. When enabled:</p>
 <ul>
-    <li><strong>What is shared:</strong> timer metadata (labels, durations, schedules), timer groups, session steps, and audio note files.</li>
+    <li><strong>What is shared:</strong> timer metadata (labels, durations, schedules), timer groups, session steps, audio note files, and notebook/blackboard drawings.</li>
     <li><strong>How it works:</strong> devices discover each other via mDNS on the local network and connect directly over WebSocket. No data passes through external servers.</li>
     <li><strong>Security:</strong> all data messages are encrypted with AES-256-GCM. Keys are established via ECDH P-256 key exchange during an explicit pairing step that requires a 6-digit code displayed on screen.</li>
     <li><strong>User control:</strong> sync is off by default. It requires the user to explicitly enable it, initiate pairing, and confirm the connection code.</li>
 </ul>
 
 <h2>4. Microphone</h2>
-<p>Rimly requests microphone permission only when the user chooses to record an audio note. Recordings are stored locally on the device and are never sent to external servers. They may be shared with paired devices via WiFi Sync (see section 3) at the user's explicit request.</p>
+<p>Rimly requests microphone permission only when the user chooses to record an audio note. Recordings are stored locally on the device and are never sent to our servers. They may be shared with paired devices via WiFi Sync (see section 3) at the user's explicit request.</p>
 
 <h2>5. Notifications and alarms</h2>
 <p>Rimly requests notification permission to alert you when timers complete. It uses exact alarm scheduling to ensure timers fire on time. These permissions are used solely for timer functionality.</p>
 
-<h2>6. No data collection</h2>
-<p>Rimly does not collect, sell, or share any personal data. There are no accounts, no sign-in, no advertising, and no analytics SDKs.</p>
+<h2>6. Diagnostics and analytics (Firebase)</h2>
+<p>To keep the app stable and improve it over time, Rimly uses two Google services provided by Firebase:</p>
+<ul>
+    <li><strong>Firebase Crashlytics:</strong> when the app crashes, a crash report is sent to Google servers. The report contains the stack trace, the device model, the operating system version, and technical state at the time of the crash. It does not include the content of your timers, notes, drawings or audio recordings.</li>
+    <li><strong>Firebase Analytics:</strong> basic usage events are collected (such as screens viewed and session duration), along with a device identifier (Android Advertising ID / App Instance ID) and an approximate location derived from the IP address. This helps us understand which features are used and where improvements are needed.</li>
+</ul>
+<p>All this data is transmitted over HTTPS, processed by Google on our behalf, and is not shared with advertising networks or other third parties. Firebase's own privacy information is available at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+<p>You can limit personalized use of your Android Advertising ID from your device's system settings (Settings &rarr; Privacy &rarr; Ads).</p>
 
-<h2>7. Contact</h2>
-<p>For questions about this policy, contact: <a href="mailto:lifedotp@gmail.com">lifedotp@gmail.com</a></p>
+<h2>7. What Rimly does NOT do</h2>
+<ul>
+    <li>No user accounts, no sign-in, no passwords.</li>
+    <li>No advertising displayed in the app.</li>
+    <li>No sale of data to third parties.</li>
+    <li>No tracking across other apps or websites.</li>
+    <li>No access to your contacts, photos, calendar, SMS or location beyond what is described above.</li>
+</ul>
+
+<h2>8. Children</h2>
+<p>Rimly is suitable for general audiences and does not knowingly collect data from children under 13. The diagnostic and analytics data described in section 6 is not used to profile individual users.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, the new version will be published at the same URL with an updated "Last updated" date.</p>
+
+<h2>10. Contact</h2>
+<p>For questions about this policy, or to request information about data we may hold that relates to your device, contact: <a href="mailto:lifedotp@gmail.com">lifedotp@gmail.com</a></p>
 
 </body>
 </html>
